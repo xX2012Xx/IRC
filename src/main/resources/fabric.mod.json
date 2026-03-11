@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "pugirc",
+	"version": "${version}",
+	"name": "PugIRC",
+	"description": "Standalone IRC relay chat mod",
+	"authors": ["koko"],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"dev.pugirc.PugIrcClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "pugirc.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
