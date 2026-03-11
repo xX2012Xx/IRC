@@ -17,22 +17,18 @@ Un mod client-side para Minecraft Fabric que añade un chat IRC global, permitie
 ### Mensajes Directos (DMs)
 - Envía mensajes privados a cualquier usuario de IRC conectado.
 - Recibe notificaciones de DMs con un sonido de alerta.
-- Historial por conversación almacenado en memoria.
 
 ### Notificaciones de Menciones y Respuestas
 - Reproduce un sonido cuando alguien menciona tu nombre de usuario, alias o nombre de Discord vinculado en un mensaje.
 - También se activa cuando un usuario de Discord responde a tu mensaje (el patrón `-> TuNombre`).
-- Se puede activar/desactivar mediante comando.
 
 ### Vista Previa de Imágenes y GIFs al Pasar el Mouse
 - Al pasar el mouse sobre enlaces de imágenes/GIFs en el chat se muestra una vista previa inline.
 - Soporta: `.png`, `.jpg`, `.gif`, `.webp`, `.bmp`, archivos adjuntos de Discord, Imgur, Tenor, Giphy, Gyazo, Catbox, Lightshot, y más.
-- Los GIFs animados se reproducen en tiempo real dentro de la vista previa.
-- Sin caché en disco — las imágenes se cargan en memoria solo mientras se está hovereando y se liberan inmediatamente al mover el mouse.
 
 ### Presencia de Usuarios
 - Ve quién está conectado con el comando `/ircusers`.
-- Anuncios de entrada/salida cuando los usuarios se conectan o desconectan (se puede desactivar).
+- Anuncios de entrada/salida cuando los usuarios se conectan o desconectan
 
 ### Personalización por Usuario (Lado del Servidor)
 - Colores de nombre personalizados por jugador (obtenidos del servidor).
